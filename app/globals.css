@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+/* @import "tailwindcss"; */
+
+.container {
+  max-width: 1560px;
+  margin: 0 auto;
+}
+
+.primary-color {
+  color: #493BB8;
+}
+
